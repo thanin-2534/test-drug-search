@@ -1,0 +1,194 @@
+[
+  {
+    "brand": "Bilaxten",
+    "mims_class": "Antihistamines & Antiallergics",
+    "products": [
+      {
+        "product": "Bilaxten tab 20 mg",
+        "ingredient": "bilastine",
+        "packing": "5 × 10's",
+        "atc": "R06AX29 - bilastine : Belongs to the class of other antihistamines for systemic use."
+      }
+    ],
+    "relationships": [
+      "Featured",
+      "Distributed by Zuellig Pharma"
+    ],
+    "color": "#06b6d4",
+    "slug": "bilaxten"
+  },
+  {
+    "brand": "Bilaxten ODT",
+    "mims_class": "Antihistamines & Antiallergics",
+    "products": [
+      {
+        "product": "Bilaxten ODT orodispersible tab 10 mg",
+        "ingredient": "bilastine",
+        "packing": "50's; 1 × 10's",
+        "atc": "R06AX29 - bilastine : Belongs to the class of other antihistamines for systemic use."
+      }
+    ],
+    "relationships": [
+      "Featured",
+      "Distributed by Zuellig Pharma"
+    ],
+    "color": "#06b6d4",
+    "slug": "bilaxten-odt"
+  },
+  {
+    "brand": "Nebilet",
+    "mims_class": "Beta-Blockers",
+    "products": [
+      {
+        "product": "Nebilet tab 5 mg",
+        "ingredient": "nebivolol hydrochloride",
+        "packing": "2 × 14's",
+        "atc": "C07AB12 - nebivolol : Belongs to the class of selective beta-blocking agents. Used in the treatment of cardiovascular diseases."
+      }
+    ],
+    "relationships": [
+      "Featured",
+      "Distributed by Zuellig Pharma"
+    ],
+    "color": "#8b5cf6",
+    "slug": "nebilet"
+  },
+  {
+    "brand": "Ranexa",
+    "mims_class": "Anti-Anginal Drugs",
+    "products": [
+      {
+        "product": "Ranexa PR tab 375 mg",
+        "ingredient": "ranolazine",
+        "packing": "3 × 20's",
+        "atc": "C01EB18 - ranolazine : Belongs to the class of other cardiac preparations."
+      },
+      {
+        "product": "Ranexa PR tab 500 mg",
+        "ingredient": "ranolazine",
+        "packing": "3 × 20's",
+        "atc": "C01EB18 - ranolazine : Belongs to the class of other cardiac preparations."
+      }
+    ],
+    "relationships": [
+      "Featured",
+      "Distributed by Zuellig Pharma"
+    ],
+    "color": "#ef4444",
+    "slug": "ranexa"
+  },
+  {
+    "brand": "Arcoxia",
+    "mims_class": "Nonsteroidal Anti-Inflammatory Drugs (NSAIDs)",
+    "products": [
+      {
+        "product": "Arcoxia tab 120 mg",
+        "ingredient": "etoricoxib",
+        "packing": "30's",
+        "atc": "M01AH05 - etoricoxib : Belongs to the class of non-steroidal antiinflammatory and antirheumatic products, coxibs."
+      },
+      {
+        "product": "Arcoxia tab 30 mg",
+        "ingredient": "etoricoxib",
+        "packing": "30's",
+        "atc": "M01AH05 - etoricoxib : Belongs to the class of non-steroidal antiinflammatory and antirheumatic products, coxibs."
+      },
+      {
+        "product": "Arcoxia tab 60 mg",
+        "ingredient": "etoricoxib",
+        "packing": "30's",
+        "atc": "M01AH05 - etoricoxib : Belongs to the class of non-steroidal antiinflammatory and antirheumatic products, coxibs."
+      },
+      {
+        "product": "Arcoxia tab 90 mg",
+        "ingredient": "etoricoxib",
+        "packing": "30's",
+        "atc": "M01AH05 - etoricoxib : Belongs to the class of non-steroidal antiinflammatory and antirheumatic products, coxibs."
+      }
+    ],
+    "relationships": [
+      "Marketer for Organon",
+      "Distributed by Zuellig Pharma"
+    ],
+    "color": "#f97316",
+    "slug": "arcoxia"
+  },
+  {
+    "brand": "Galvus",
+    "mims_class": "Antidiabetic Agents",
+    "products": [
+      {
+        "product": "Galvus tab 50 mg",
+        "ingredient": "vildagliptin",
+        "packing": "4 × 14's",
+        "atc": "A10BH02 - vildagliptin : Belongs to the class of dipeptidyl peptidase 4 (DPP-4) inhibitors. Used in the treatment of diabetes."
+      }
+    ],
+    "relationships": [
+      "Distributed by Zuellig Pharma",
+      "Marketer for Novartis"
+    ],
+    "color": "#10b981",
+    "slug": "galvus"
+  },
+  {
+    "brand": "Galvus Met",
+    "mims_class": "Antidiabetic Agents",
+    "products": [
+      {
+        "product": "Galvus Met FC tab 50 mg/1000 mg",
+        "ingredient": "metformin hydrochloride, vildagliptin",
+        "packing": "6 × 10's",
+        "atc": "A10BD08 - metformin and vildagliptin : Belongs to the class of combinations of oral blood glucose lowering drugs. Used in the treatment of diabetes."
+      },
+      {
+        "product": "Galvus Met FC tab 50 mg/500 mg",
+        "ingredient": "metformin hydrochloride, vildagliptin",
+        "packing": "6 × 10's",
+        "atc": "A10BD08 - metformin and vildagliptin : Belongs to the class of combinations of oral blood glucose lowering drugs. Used in the treatment of diabetes."
+      }
+    ],
+    "relationships": [
+      "Distributed by Zuellig Pharma",
+      "Marketer for Novartis"
+    ],
+    "color": "#10b981",
+    "slug": "galvus-met"
+  },
+  {
+    "brand": "NAC long",
+    "mims_class": "Cough & Cold Preparations; Antidotes & Detoxifying Agents",
+    "products": [
+      {
+        "product": "NAC long effervescent tab 600 mg",
+        "ingredient": "acetylcysteine",
+        "packing": "10's",
+        "atc": "R05CB01 - acetylcysteine : Belongs to the class of mucolytics. Used in the treatment of wet cough."
+      }
+    ],
+    "relationships": [
+      "Marketer for Temmler",
+      "Distributed by Zuellig Pharma"
+    ],
+    "color": "#3b82f6",
+    "slug": "nac-long"
+  },
+  {
+    "brand": "Tebonin Forte",
+    "mims_class": "Peripheral Vasodilators & Cerebral Activators; Supplements & Adjuvant Therapy",
+    "products": [
+      {
+        "product": "Tebonin Forte FC tab 120 mg",
+        "ingredient": "ginkgo biloba",
+        "packing": "30's",
+        "atc": "N06DX02 - Ginkgo folium : Belongs to the class of other anti-dementia drugs."
+      }
+    ],
+    "relationships": [
+      "Marketer for Dr Willmar Schwabe",
+      "Distributed by Zuellig Pharma"
+    ],
+    "color": "#ec4899",
+    "slug": "tebonin-forte"
+  }
+]
